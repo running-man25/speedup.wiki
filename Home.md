@@ -2,7 +2,7 @@
 
  **[Nord 加速](http://get.affiliatescn.net/aff_c?offer_id=153&aff_id=35497)**  <br/>
 
-[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1583447599/tt-Github/VPN/Image-14_sx2ou7.jpg">](http://get.affiliatescn.net/aff_c?offer_id=153&aff_id=35497)
+[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1579217410/tt-Github/VPN/015_qfmmhc.jpg">](http://get.affiliatescn.net/aff_c?offer_id=153&aff_id=35497)
 
 
 
