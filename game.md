@@ -6,7 +6,10 @@
 
 * 好用的梯子
       用的是国外付费的那种， 免费的不太稳定。
-      具体的可以看这里 -->
+      可能会有点碎银子，可以简单用用， 然后kun 掉。  具体操作都差不多
+一种是 expressVxx **他们家官网 [www.expressVPN.com](https://cutt.ly/Sb6PVky)**
+另一个是nordVxx**他们家官网 [www.nordVPN.com](https://cutt.ly/LteOhIs)**
+
 * Go谷歌安装器
      出墙后， apk 下载链接
      http://www.appchina.com/app/com.goplaycn.googleinstall
