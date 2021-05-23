@@ -15,8 +15,7 @@
      出墙后， apk 下载链接
      http://www.appchina.com/app/com.goplaycn.googleinstall
 * google play 安装包
-
-       出墙后， apk 下载链接
+      出墙后， apk 下载链接
       https://apkpure.com/cn/google-play-store/com.android.vending
 * chrome 浏览器
 
