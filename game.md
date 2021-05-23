@@ -12,12 +12,9 @@
 
 * Go谷歌安装器
 
-     出墙后， apk 下载链接
-     http://www.appchina.com/app/com.goplaycn.googleinstall
+     出墙后， apk 下载链接 http://www.appchina.com/app/com.goplaycn.googleinstall
 * google play 安装包
-      出墙后， apk 下载链接
-      https://apkpure.com/cn/google-play-store/com.android.vending
+      出墙后， apk 下载链接 https://apkpure.com/cn/google-play-store/com.android.vending
 * chrome 浏览器
 
-       出墙后， apk 下载链接
-       https://apkpure.com/cn/google-chrome-fast-secure/com.android.chrome
+       出墙后， apk 下载链接 https://apkpure.com/cn/google-chrome-fast-secure/com.android.chrome
